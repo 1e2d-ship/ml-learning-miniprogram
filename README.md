@@ -40,3 +40,18 @@ python build_mp.py
 
 ## 关于与隐私
 `pages/about` 已加“关于与隐私”页，说明不收集个人信息、学习记录只存本机；审核时更容易说明。
+
+
+---
+
+## 界面预览（H5 伴学版）
+
+> 微信小程序与随附 H5 版共享同一套章节、题库与学习功能；H5 版可直接用浏览器打开 `h5/index.html`。
+
+| 首页 | 章节学习 |
+| --- | --- |
+| ![首页](docs/screenshots/h5-home.png) | ![章节学习](docs/screenshots/h5-learn.png) |
+| **章节精读** | **答题** |
+| ![章节精读](docs/screenshots/h5-reader.png) | ![答题](docs/screenshots/h5-quiz.png) |
+| **结果页** | **教材习题** |
+| ![结果页](docs/screenshots/h5-result.png) | ![教材习题](docs/screenshots/h5-tasks.png) |
