@@ -1,0 +1,32 @@
+<view class="page">
+  <view class="head">
+    <text class="t">机器学习 · 学习中心</text>
+    <text class="s">版本 {{version}} · 课程配套免费学习工具</text>
+  </view>
+
+  <view class="card">
+    <text class="h">这个小程序做什么</text>
+    <text class="p">面向本课程学生的机器学习知识点学习与自测工具：按阶段阅读章节讲义、标记学习进度、做选择/多选/填空/判断练习、查看错题与解析。</text>
+    <text class="p">免费使用，无广告、无付费、无学科培训服务。</text>
+  </view>
+
+  <view class="card">
+    <text class="h">数据与隐私</text>
+    <text class="p">1. 不收集姓名、手机号、位置、通讯录、微信头像等个人信息；</text>
+    <text class="p">2. 学习进度、答题记录、错题只保存在你本机的微信缓存中，不上传服务器；</text>
+    <text class="p">3. 清除小程序缓存或更换手机后，记录会丢失；</text>
+    <text class="p">4. 不接入广告、支付、第三方统计 SDK。</text>
+  </view>
+
+  <view class="card">
+    <text class="h">内容说明</text>
+    <text class="p">章节讲义与练习题由课程教师根据教材与公开资料自编/改编，仅用于本班教学；教材书后习题的参考答案仅供订正，不代表出版社官方答案。</text>
+  </view>
+
+  <view class="card">
+    <text class="h">反馈</text>
+    <text class="p">发现题目错误、解析不清或功能问题，请通过班级群联系任课教师。</text>
+  </view>
+
+  <button class="btn btn-ghost btn-lg" bindtap="back">返回</button>
+</view>

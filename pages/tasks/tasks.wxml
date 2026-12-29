@@ -1,0 +1,21 @@
+<view class="page">
+  <view class="head">
+    <text class="t">教材习题</text>
+    <text class="s">书后计算/编程/实验题 · 共 {{list.length}} 道</text>
+  </view>
+
+  <scroll-view scroll-x class="chips">
+    <view class="chip {{filter === 0 ? 'on' : ''}}" bindtap="setFilter" data-ch="0">全部</view>
+    <view wx:for="{{chapters}}" wx:key="*this" class="chip {{filter === item ? 'on' : ''}}" bindtap="setFilter" data-ch="{{item}}">第 {{item}} 章</view>
+  </scroll-view>
+
+  <view wx:for="{{list}}" wx:key="id" class="task">
+    <view class="ttop"><text class="tch">教材第 {{item.bookCh}} 章</text><text class="ttype">{{item.type}}</text><text class="tkp">{{item.kp}}</text></view>
+    <text class="title">{{item.title}}</text>
+    <text class="q">{{item.task}}</text>
+    <view class="ansbtn" bindtap="toggle" data-id="{{item.id}}">{{open[item.id] ? '收起答案 ↑' : '查看参考答案 →'}}</view>
+    <view wx:if="{{open[item.id]}}" class="ans">{{item.answer}}</view>
+  </view>
+
+  <view class="back" bindtap="home">返回首页</view>
+</view>

@@ -1,0 +1,22 @@
+<view class="page">
+  <view class="head">
+    <text class="t">学习记录</text>
+    <text class="s">{{learnedText}}</text>
+  </view>
+  <view class="report">{{report}}</view>
+  <button class="btn btn-ghost btn-lg" bindtap="showReport">查看学习报告（可截图发给老师）</button>
+
+  <view class="section"><text class="t2">最近练习</text></view>
+  <view wx:if="{{!list.length}}" class="empty">还没有练习记录，做完一套题就会出现在这里。</view>
+  <view wx:for="{{list}}" wx:key="date" class="item">
+    <text class="pct">{{item.pct}}</text>
+    <view class="info">
+      <text class="name">{{item.name}} · {{item.right}}/{{item.total}}</text>
+      <text class="meta">{{item.date}} · 用时 {{item.time}}</text>
+    </view>
+  </view>
+
+  <view class="reset" bindtap="reset">清空全部记录</view>
+  <view class="reset" bindtap="about">关于与隐私</view>
+  <view class="back" bindtap="home">返回首页</view>
+</view>

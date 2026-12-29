@@ -1,0 +1,12 @@
+.head { display: flex; justify-content: space-between; align-items: center; margin: 12rpx 4rpx 24rpx; }
+.head .t { display: block; font-size: 40rpx; font-weight: 800; }
+.head .s { display: block; font-size: 21rpx; color: #64748b; margin-top: 4rpx; }
+.mini { font-size: 22rpx; padding: 16rpx 24rpx; }
+.item { background: #fff; border: 1rpx solid #e5eaf4; border-radius: 24rpx; padding: 22rpx 22rpx; margin-bottom: 14rpx; }
+.itop { display: flex; gap: 14rpx; justify-content: space-between; }
+.q { flex: 1; font-size: 25rpx; font-weight: 650; line-height: 1.6; }
+.del { font-size: 19rpx; color: #64748b; flex: 0 0 auto; }
+.a { display: block; font-size: 21rpx; color: #0ea472; margin-top: 8rpx; }
+.k { display: block; font-size: 19rpx; color: #64748b; margin-top: 4rpx; }
+.empty { text-align: center; color: #64748b; font-size: 23rpx; padding: 120rpx 30rpx; line-height: 2; white-space: pre-line; }
+.back { text-align: center; font-size: 22rpx; color: #64748b; margin-top: 34rpx; text-decoration: underline; }

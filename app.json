@@ -1,0 +1,22 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/learn/learn",
+    "pages/chapter/chapter",
+    "pages/quiz/quiz",
+    "pages/result/result",
+    "pages/wrong/wrong",
+    "pages/history/history",
+    "pages/tasks/tasks",
+    "pages/about/about"
+  ],
+  "window": {
+    "navigationBarTitleText": "机器学习",
+    "navigationBarBackgroundColor": "#4f46e5",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#f5f7fc",
+    "backgroundTextStyle": "dark"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

@@ -1,0 +1,6 @@
+{
+  "desc": "机器学习学习中心",
+  "rules": [
+    { "action": "allow", "page": "*" }
+  ]
+}

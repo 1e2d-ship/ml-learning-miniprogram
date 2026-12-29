@@ -1,0 +1,52 @@
+<view class="page">
+  <view class="hero" wx:if="{{cp}}">
+    <text class="eyebrow">{{cp.stage}}</text>
+    <text class="h1">先学懂，</text>
+    <text class="h1">再刷题。</text>
+    <text class="sub">已学 {{cp.done}}/{{cp.chapters.length}} 章</text>
+    <button class="btn btn-white btn-lg" bindtap="continueLearn">{{allDone ? '做一套 100 题' : (cp.done ? '继续学习' : '开始学习')}} →</button>
+    <view class="stats">
+      <view><text class="num">{{learned}}/{{total}}</text><text class="lab">已学章节</text></view>
+      <view><text class="num">{{answered}}</text><text class="lab">累计答题</text></view>
+      <view><text class="num">{{acc}}%</text><text class="lab">正确率</text></view>
+    </view>
+  </view>
+
+  <view class="section"><text class="t">学习阶段</text><text class="s">学完一章，打一个勾</text></view>
+  <view class="weeks">
+    <view wx:for="{{parts}}" wx:key="week" class="week {{item.week === cp.week ? 'active' : ''}}" bindtap="openPart" data-week="{{item.week}}">
+      <text class="wk">{{item.stageNo}}</text>
+      <text class="wt">{{item.title}}</text>
+      <view class="bar"><view class="in" style="width:{{item.pct}}%"></view></view>
+      <view class="meta"><text>{{item.done}}/{{item.chapters.length}} 章</text><text>{{item.done === item.chapters.length ? '已完成 ✓' : '继续'}}</text></view>
+    </view>
+  </view>
+
+  <button class="btn btn-primary btn-lg" style="margin-top:24rpx" bindtap="startWeek">✏️ 做本阶段练习 →</button>
+
+  <view class="section"><text class="t">随时练</text><text class="s">主动刷题</text></view>
+  <view class="quick">
+    <view class="q" bindtap="startQuick"><text class="qt">⚡ 30 题快练</text><text class="qs">碎片时间，随时开刷</text></view>
+    <view class="q" bindtap="startExam"><text class="qt">📝 100 题模拟卷</text><text class="qs">12 个模块随机抽题</text></view>
+    <view class="q" bindtap="openWrong"><text class="qt">🔁 错题本</text><text class="qs">{{wrong}} 道待攻克</text></view>
+    <view class="q" bindtap="openHistory"><text class="qt">📈 学习记录</text><text class="qs">已学 + 答题 + 报告</text></view>
+    <view class="q wide" bindtap="openTasks"><text class="qt">📖 教材习题</text><text class="qs">38 道书后计算/编程题 + 参考答案</text></view>
+  </view>
+
+  <view class="section"><text class="t">全部章节</text><text class="s">点击先读知识点</text></view>
+  <view class="chapters">
+    <block wx:for="{{parts}}" wx:key="week" wx:for-item="p">
+      <view wx:for="{{p.chapters}}" wx:key="n" wx:for-item="c" class="chapter" bindtap="openChapter" data-ch="{{c.n}}">
+        <text class="n">{{c.n}}</text>
+        <view>
+          <text class="ct">{{c.title}}</text>
+          <text class="cs">教材第 {{c.bookCh}} 章</text>
+        </view>
+      </view>
+    </block>
+  </view>
+
+  <view class="tips">
+    <text class="b">学习节奏：</text>先读本章知识点 → 点「标记已学完」→ 做本章/阶段练习 → 错题进错题本。
+  </view>
+</view>

@@ -1,0 +1,16 @@
+.head { margin: 12rpx 4rpx 18rpx; }
+.head .t { display: block; font-size: 40rpx; font-weight: 800; }
+.head .s { display: block; font-size: 21rpx; color: #64748b; margin-top: 4rpx; }
+.chips { white-space: nowrap; margin-bottom: 18rpx; }
+.chip { display: inline-block; font-size: 21rpx; color: #64748b; background: #fff; border: 1rpx solid #e5eaf4; border-radius: 99rpx; padding: 8rpx 18rpx; margin-right: 10rpx; }
+.chip.on { background: #4f46e5; color: #fff; border-color: #4f46e5; }
+.task { background: #fff; border: 1rpx solid #e5eaf4; border-radius: 24rpx; padding: 22rpx; margin-bottom: 14rpx; }
+.ttop { display: flex; gap: 10rpx; align-items: center; flex-wrap: wrap; margin-bottom: 8rpx; }
+.tch { font-size: 19rpx; color: #4f46e5; background: rgba(79,70,229,.1); padding: 4rpx 12rpx; border-radius: 6rpx; }
+.ttype { font-size: 19rpx; color: #64748b; background: #f6f8fc; border: 1rpx solid #e5eaf4; padding: 4rpx 12rpx; border-radius: 6rpx; }
+.tkp { font-size: 19rpx; color: #64748b; }
+.title { display: block; font-size: 26rpx; font-weight: 700; line-height: 1.5; }
+.q { display: block; font-size: 23rpx; line-height: 1.7; color: #111827; margin: 8rpx 0 12rpx; }
+.ansbtn { font-size: 22rpx; font-weight: 650; color: #4f46e5; padding: 4rpx 0; }
+.ans { margin-top: 10rpx; background: #f6f8fc; border: 1rpx solid #e5eaf4; border-radius: 14rpx; padding: 16rpx; font-size: 22rpx; line-height: 1.8; color: #111827; }
+.back { text-align: center; font-size: 22rpx; color: #64748b; margin-top: 30rpx; text-decoration: underline; }

@@ -1,0 +1,42 @@
+<view class="page" wx:if="{{q}}">  <view class="top">
+    <view class="meta"><text>{{idx + 1}} / {{list.length}}</text><text class="timer">⏱ {{timerText}}</text></view>
+    <view class="bar"><view class="in" style="width:{{progress}}%"></view></view>
+  </view>
+
+  <view class="qcard">
+    <view class="tags">
+      <text class="tag">模块 {{q.ch}} · {{q.chTitle}}</text>
+      <text class="tag ghost">{{typeLabel}}</text>
+      <text class="tag ghost">{{diff}}</text>
+    </view>
+    <text class="qtext">{{q.q}}</text>
+
+    <view wx:if="{{q.type !== 'fill'}}" class="options">
+      <view wx:for="{{q.options}}" wx:key="*this"
+        class="opt {{selMap[index] && !locked ? 'sel' : ''}} {{locked && rightMap[index] ? 'right' : ''}} {{locked && selMap[index] && !ok ? 'wrong' : ''}}"
+        bindtap="choose" data-i="{{index}}">
+        <text class="letter">{{letters[index]}}</text>
+        <text class="otext">{{item}}</text>
+      </view>
+      <text wx:if="{{q.type === 'multi'}}" class="fhint">多选题：选全所有正确项，再提交</text>
+    </view>
+
+    <view wx:else class="fill">
+      <input class="finput" placeholder="输入答案后点提交" value="{{fillValue}}" bindinput="onFill" disabled="{{locked}}" />
+      <text class="fhint">只填关键词即可，例如：信息增益、K-means、过拟合</text>
+    </view>
+  </view>
+
+  <view wx:if="{{feedback}}" class="fb {{ok ? 'ok' : 'bad'}}">
+    <view class="fbtop">
+      <text class="state">{{ok ? '✓ 回答正确' : '✕ 回答错误'}}</text>
+      <text wx:if="{{!ok}}" class="ans">正确答案：{{feedback.answer}}</text>
+    </view>
+    <view class="kp"><text class="kpl">知识点</text><text>{{feedback.kp}}</text></view>
+    <text wx:if="{{!ok}}" class="explain">{{feedback.explain}}</text>
+  </view>
+
+  <button wx:if="{{!locked}}" class="btn btn-primary btn-lg" style="margin-top:24rpx" bindtap="submit">提交答案</button>
+  <button wx:if="{{locked && showNext}}" class="btn btn-primary btn-lg" style="margin-top:24rpx" bindtap="next">下一题 →</button>
+</view>
+<view wx:if="{{!q}}" style="padding:60rpx;color:#64748b;font-size:24rpx">题目加载中…</view>

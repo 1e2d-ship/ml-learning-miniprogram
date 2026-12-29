@@ -1,0 +1,37 @@
+<view class="page" wx:if="{{r}}">
+  <view class="score">
+    <view class="ring"><text class="big">{{r.pct}}</text><text class="lab">得分率</text></view>
+    <text class="title">{{title}}</text>
+    <text class="sub">{{r.label}} · 共 {{r.total}} 题</text>
+  </view>
+
+  <view class="stats">
+    <view class="stat"><text class="n">{{r.right}}</text><text class="l">答对</text></view>
+    <view class="stat"><text class="n">{{r.total - r.right}}</text><text class="l">答错</text></view>
+    <view class="stat"><text class="n">{{time}}</text><text class="l">用时</text></view>
+  </view>
+
+  <view class="card bars" wx:if="{{r.bars.length}}">
+    <text class="h">各章正确率</text>
+    <view wx:for="{{r.bars}}" wx:key="ch" class="row">
+      <text class="bl">{{item.ch}}. {{item.title}}</text>
+      <view class="bt"><view class="bi" style="width:{{item.pct}}%"></view></view>
+      <text class="bv">{{item.pct}}%</text>
+    </view>
+  </view>
+
+  <view class="card review" wx:if="{{r.wrong.length}}">
+    <text class="h">错题解析（{{r.wrong.length}} 题）</text>
+    <view wx:for="{{r.wrong}}" wx:key="q" class="item">
+      <text class="q">{{item.q}}</text>
+      <text class="a">答案：{{item.answer}}</text>
+      <text class="k">{{item.kp}} · {{item.explain}}</text>
+    </view>
+  </view>
+
+  <view class="actions">
+    <button class="btn btn-ghost" bindtap="again">再来一套</button>
+    <button class="btn btn-primary" bindtap="wrongOnly">去错题本</button>
+  </view>
+  <view class="back" bindtap="home">返回首页</view>
+</view>

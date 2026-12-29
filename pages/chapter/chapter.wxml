@@ -1,0 +1,39 @@
+<view class="page" wx:if="{{chapter}}">
+  <view class="top">
+    <view class="meta"><text>{{stage}} · 模块 {{chapter.n}}</text><text>{{pct}}%</text></view>
+    <view class="bar"><view class="in" style="width:{{pct}}%"></view></view>
+  </view>
+
+  <view class="head">
+    <text class="tag">模块 {{chapter.n}} · 教材第 {{chapter.bookCh}} 章</text>
+    <text class="title">{{chapter.title}}</text>
+    <text class="sub">{{chapter.summary}}</text>
+  </view>
+
+  <image class="cover" src="{{chapter.image}}" mode="widthFix"></image>
+
+  <view class="figs" wx:if="{{chapter.figures.length}}">
+    <view class="fig" wx:for="{{chapter.figures}}" wx:key="src">
+      <image class="figimg" src="{{item.src}}" mode="widthFix"></image>
+      <text class="figcap">{{item.caption}}</text>
+    </view>
+  </view>
+
+  <view class="must" wx:if="{{must.length}}">
+    <text class="mlabel">考试重点</text>
+    <text wx:for="{{must}}" wx:key="*this" class="mtag">{{item}}</text>
+  </view>
+
+  <view class="sec" wx:for="{{chapter.sections}}" wx:key="id">
+    <text class="sec-title">{{item.title}}</text>
+    <rich-text class="rich" nodes="{{item.html}}"></rich-text>
+  </view>
+
+  <view class="actions">
+    <button class="btn btn-ghost" bindtap="prev" disabled="{{!hasPrev}}">← 上一章</button>
+    <button class="btn {{learned ? 'btn-done' : 'btn-primary'}}" bindtap="mark">{{learned ? '已学完 ✓' : '标记已学完 ✓'}}</button>
+    <button class="btn btn-ghost" bindtap="next" disabled="{{!hasNext}}">下一章 →</button>
+  </view>
+  <button class="btn btn-ghost btn-lg" style="margin-top:16rpx" bindtap="practice">做本章练习</button>
+  <view class="back" bindtap="backLearn">返回阶段</view>
+</view>

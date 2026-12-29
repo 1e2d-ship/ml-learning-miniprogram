@@ -1,0 +1,23 @@
+.top { padding: 6rpx 4rpx 16rpx; }
+.meta { display: flex; justify-content: space-between; font-size: 21rpx; color: #64748b; margin-bottom: 8rpx; }
+.bar { height: 8rpx; background: #e5eaf4; border-radius: 99rpx; overflow: hidden; }
+.bar .in { height: 100%; background: linear-gradient(90deg,#4f46e5,#0891b2); }
+.head { padding: 18rpx 4rpx 4rpx; }
+.tag { display: inline-block; font-size: 20rpx; font-weight: 700; color: #4f46e5; background: rgba(79,70,229,.1); padding: 6rpx 14rpx; border-radius: 8rpx; }
+.title { display: block; font-size: 46rpx; font-weight: 800; line-height: 1.35; margin: 16rpx 0 8rpx; }
+.sub { display: block; font-size: 23rpx; color: #64748b; line-height: 1.7; }
+.cover { width: 100%; border-radius: 24rpx; margin: 22rpx 0 10rpx; background: #fff; border: 1rpx solid #e5eaf4; }
+.figs { display: grid; gap: 12rpx; margin: 12rpx 0 4rpx; }
+.fig { background: #fff; border: 1rpx solid #e5eaf4; border-radius: 22rpx; padding: 10rpx 10rpx 8rpx; }
+.figimg { width: 100%; border-radius: 12rpx; display: block; }
+.figcap { display: block; font-size: 21rpx; color: #64748b; line-height: 1.6; margin-top: 6rpx; padding: 0 4rpx; }
+.must { display: flex; flex-wrap: wrap; gap: 10rpx; align-items: center; margin: 14rpx 4rpx 8rpx; }
+.mlabel { font-size: 19rpx; font-weight: 800; letter-spacing: 2rpx; color: #b45309; }
+.mtag { font-size: 20rpx; color: #92400e; background: rgba(245,158,11,.14); border: 1rpx solid rgba(245,158,11,.3); padding: 6rpx 14rpx; border-radius: 99rpx; }
+.sec { background: #fff; border: 1rpx solid #e5eaf4; border-radius: 26rpx; padding: 26rpx 24rpx; margin-top: 16rpx; box-shadow: 0 8rpx 24rpx rgba(31,41,89,.05); }
+.sec-title { display: block; font-size: 30rpx; font-weight: 750; line-height: 1.45; margin-bottom: 12rpx; padding-left: 16rpx; border-left: 6rpx solid #4f46e5; }
+.rich { font-size: 26rpx; line-height: 1.9; color: #111827; }
+.actions { display: flex; gap: 12rpx; margin-top: 24rpx; }
+.actions .btn { flex: 1; font-size: 23rpx; padding: 22rpx 8rpx; }
+.btn-done { background: #0ea472; color: #fff; }
+.back { text-align: center; font-size: 22rpx; color: #64748b; margin-top: 30rpx; text-decoration: underline; }

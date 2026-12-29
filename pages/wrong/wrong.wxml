@@ -1,0 +1,22 @@
+<view class="page">
+  <view class="head">
+    <view>
+      <text class="t">错题本</text>
+      <text class="s">{{list.length}} 道题，答对一次自动移出</text>
+    </view>
+    <button class="btn btn-primary mini" bindtap="redo" wx:if="{{list.length}}">开始重做</button>
+  </view>
+
+  <view wx:if="{{!list.length}}" class="empty">🌱 还没有错题。\n去刷一套题，错题会自动收进来。</view>
+
+  <view wx:for="{{list}}" wx:key="id" class="item">
+    <view class="itop">
+      <text class="q">{{item.q}}</text>
+      <text class="del" bindtap="remove" data-id="{{item.id}}">移除</text>
+    </view>
+    <text class="a">答案：{{item.answer}}</text>
+    <text class="k">{{item.kp}} · 错 {{item.n}} 次</text>
+  </view>
+
+  <view class="back" bindtap="home">返回首页</view>
+</view>

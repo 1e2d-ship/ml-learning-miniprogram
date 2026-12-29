@@ -1,0 +1,6 @@
+.head { margin: 12rpx 4rpx 22rpx; }
+.head .t { display: block; font-size: 38rpx; font-weight: 800; }
+.head .s { display: block; font-size: 21rpx; color: #64748b; margin-top: 6rpx; }
+.card { background: #fff; border: 1rpx solid #e5eaf4; border-radius: 24rpx; padding: 24rpx 22rpx; margin-bottom: 16rpx; }
+.h { display: block; font-size: 26rpx; font-weight: 700; margin-bottom: 10rpx; }
+.p { display: block; font-size: 23rpx; line-height: 1.8; color: #5b6577; margin-bottom: 6rpx; }

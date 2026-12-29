@@ -1,0 +1,28 @@
+<view class="page" wx:if="{{part}}">
+  <view class="head">
+    <text class="wk">{{part.stage}}</text>
+    <text class="title">{{part.title}}</text>
+    <text class="sub">{{part.subtitle}}</text>
+  </view>
+
+  <view class="goal"><text class="b">学完能做到：</text>{{part.goal}}</view>
+
+  <view class="progress">
+    <text class="pt">{{done}} / {{total}} 章</text>
+    <view class="bar"><view class="in" style="width:{{pct}}%"></view></view>
+  </view>
+
+  <view class="list">
+    <view wx:for="{{part.chapters}}" wx:key="n" class="row {{item.done ? 'done' : ''}}" bindtap="openChapter" data-ch="{{item.n}}">
+      <text class="cn">{{item.done ? '✓' : item.n}}</text>
+      <view class="ci">
+        <text class="ct">模块 {{item.n}} · {{item.title}}</text>
+        <text class="cs">{{item.summary}}</text>
+      </view>
+      <text class="cc">教材第 {{item.bookCh}} 章</text>
+    </view>
+  </view>
+
+  <button class="btn btn-primary btn-lg" style="margin-top:30rpx" bindtap="startWeek">学完了，做本阶段练习 →</button>
+  <view class="back" bindtap="backHome">返回首页</view>
+</view>

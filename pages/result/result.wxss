@@ -1,0 +1,25 @@
+.score { text-align: center; padding: 30rpx 0 10rpx; }
+.ring { width: 260rpx; height: 260rpx; border-radius: 50%; margin: 0 auto; background: #fff; border: 16rpx solid #4f46e5; display: flex; flex-direction: column; align-items: center; justify-content: center; box-shadow: 0 16rpx 40rpx rgba(79,70,229,.18); }
+.big { font-size: 72rpx; font-weight: 850; line-height: 1; color: #0f172a; }
+.lab { font-size: 20rpx; color: #64748b; letter-spacing: 2rpx; margin-top: 8rpx; }
+.title { display: block; font-size: 34rpx; font-weight: 800; margin-top: 26rpx; }
+.sub { display: block; font-size: 22rpx; color: #64748b; margin-top: 8rpx; }
+.stats { display: flex; gap: 14rpx; margin: 28rpx 0; }
+.stat { flex: 1; background: #fff; border: 1rpx solid #e5eaf4; border-radius: 22rpx; padding: 20rpx 10rpx; text-align: center; }
+.stat .n { display: block; font-size: 32rpx; font-weight: 800; }
+.stat .l { display: block; font-size: 19rpx; color: #64748b; margin-top: 4rpx; }
+.card { background: #fff; border: 1rpx solid #e5eaf4; border-radius: 26rpx; padding: 24rpx 22rpx; margin-bottom: 18rpx; }
+.h { display: block; font-size: 22rpx; font-weight: 700; color: #64748b; letter-spacing: 1rpx; margin-bottom: 14rpx; }
+.row { display: flex; align-items: center; gap: 12rpx; margin-bottom: 10rpx; }
+.bl { width: 210rpx; font-size: 20rpx; color: #64748b; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.bt { flex: 1; height: 10rpx; background: #e5eaf4; border-radius: 99rpx; overflow: hidden; }
+.bi { height: 100%; background: linear-gradient(90deg,#4f46e5,#0891b2); }
+.bv { width: 66rpx; text-align: right; font-size: 20rpx; color: #64748b; }
+.item { padding: 16rpx 0; border-bottom: 1rpx dashed #e5eaf4; }
+.item:last-child { border-bottom: 0; }
+.item .q { display: block; font-size: 24rpx; font-weight: 650; line-height: 1.6; }
+.item .a { display: block; font-size: 21rpx; color: #0ea472; margin: 6rpx 0; }
+.item .k { display: block; font-size: 20rpx; color: #64748b; line-height: 1.6; }
+.actions { display: flex; gap: 14rpx; margin-top: 20rpx; }
+.actions .btn { flex: 1; }
+.back { text-align: center; font-size: 22rpx; color: #64748b; margin-top: 30rpx; text-decoration: underline; }
